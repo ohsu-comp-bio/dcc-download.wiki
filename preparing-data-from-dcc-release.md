@@ -3,7 +3,7 @@
 ### Data
 
 Moving data created from dcc-release to dcc-download.
-
+A script for these steps exists in [euler/util](https://github.com/ohsu-comp-bio/euler/blob/nginx/util/release2download.sh)
 
 #### Directories layout
 
